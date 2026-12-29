@@ -8,13 +8,6 @@
 
 Computer Science & Engineering student at NIT Manipur, building where software meets the physical world - satellite-and-IoT fusion for disaster prediction, a ground control station for autonomous UAVs, and a quadruped robot that understands natural language.
 
-## Launching Soon
-
-**[PangoRun](https://github.com/rojenwai/PangoRun-Showcase)** - multiplayer running game where a pangolin companion grows from your real runs, with Capture the Flag on real streets, live duels, and weekly leagues. Join the waitlist at [pangorun.com](https://pangorun.com)
-
-<img src="https://img.shields.io/badge/Android_%7C_iOS-Launching_Soon-8F7BFE?style=for-the-badge&labelColor=0F2027" alt="Android and iOS - Launching Soon" />
-<img src="https://img.shields.io/badge/Innotech_2026-3rd_Place-CD7F32?style=for-the-badge&labelColor=0F2027" alt="Innotech 2026 - 3rd Place" />
-
 ## Achievements
 
 **[DSGF-Landslide Early Warning System](https://github.com/rojenwai/DSGF-LandslideEarlyWarningSystem-Showcase)** - Dynamic Satellite-Ground Fusion Grid-Based Landslide Early Warning System, fusing satellite intelligence, IoT sensors, and LoRa communication with machine learning
@@ -30,6 +23,11 @@ Computer Science & Engineering student at NIT Manipur, building where software m
 **[LouAI](https://github.com/rojenwai/LouAI-Showcase)** - field intelligence platform for Manipur that reads satellite, soil, and weather data to advise farmers on what to plant in each part of a field, while giving agriculture officers a privacy-safe view of the state
 
 <img src="https://img.shields.io/badge/AI4SEVA_2026-3rd_Place-CD7F32?style=for-the-badge&labelColor=0F2027" alt="AI4SEVA 2026 - 3rd Place" />
+
+**[PangoRun](https://github.com/rojenwai/PangoRun-Showcase)** - multiplayer running game where a pangolin companion grows from your real runs, with Capture the Flag on real streets, live duels, and weekly leagues. Join the waitlist at [pangorun.com](https://pangorun.com)
+
+<img src="https://img.shields.io/badge/Android_%7C_iOS-Launching_Soon-8F7BFE?style=for-the-badge&labelColor=0F2027" alt="Android and iOS - Launching Soon" />
+<img src="https://img.shields.io/badge/Innotech_2026-3rd_Place-CD7F32?style=for-the-badge&labelColor=0F2027" alt="Innotech 2026 - 3rd Place" />
 
 ## Featured Repos
 
