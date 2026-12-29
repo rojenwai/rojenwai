@@ -31,21 +31,12 @@ Computer Science & Engineering student at NIT Manipur, building where software m
 
 ## Featured Repos
 
-**[CompanyOS](https://github.com/rojenwai/CompanyOS)** - open-source operating system for running an AI-native company, with department handbooks and a runtime that orchestrates AI agents
-
-<img src="https://img.shields.io/badge/AI_Agents-Python-F5A623?style=for-the-badge&labelColor=0F2027" alt="AI Agents - Python" />
-
-**[SimuLab](https://github.com/rojenwai/SimuLab)** - rule-based simulation sandbox where cellular automata, flocking agents, graph search, and CPU schedulers all run on one engine
-
-<img src="https://img.shields.io/badge/Simulation-TypeScript-F5A623?style=for-the-badge&labelColor=0F2027" alt="Simulation - TypeScript" />
-
-**[Astralis](https://github.com/rojenwai/Astralis)** - living digital artwork that turns real astronomical events into light, motion, and generative music
-
-<img src="https://img.shields.io/badge/Generative_Art-TypeScript-F5A623?style=for-the-badge&labelColor=0F2027" alt="Generative Art - TypeScript" />
-
-**[Yuki-Quadruped-Robot](https://github.com/rojenwai/Yuki-Quadruped-Robot)** - small companion robot that responds to plain language by walking, dancing, and waving, built on the open-source Sesame Robot project
-
-<img src="https://img.shields.io/badge/Robotics-ESP32-F5A623?style=for-the-badge&labelColor=0F2027" alt="Robotics - ESP32" />
+<p align="center">
+<a href="https://github.com/rojenwai/CompanyOS"><img src="images/companyos.svg" width="49%" alt="CompanyOS: the open-source operating system for AI-native companies" /></a>
+<a href="https://github.com/rojenwai/SimuLab"><img src="images/simulab.svg" width="49%" alt="SimuLab: one engine for cellular automata, flocking agents, graph search and CPU schedulers" /></a>
+<a href="https://github.com/rojenwai/Astralis"><img src="images/astralis.svg" width="49%" alt="Astralis: real astronomical events turned into light, motion and generative music" /></a>
+<a href="https://github.com/rojenwai/Yuki-Quadruped-Robot"><img src="images/yuki.svg" width="49%" alt="Yuki: a small quadruped robot companion that understands plain language, built on the open-source Sesame Robot project" /></a>
+</p>
 
 ## Contact
 
