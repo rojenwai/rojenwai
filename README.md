@@ -10,7 +10,7 @@ Computer Science & Engineering student at NIT Manipur, building where software m
 
 ## Launching Soon
 
-**[PangoRun](https://github.com/rojenwai/PangoRun-Showcase)** - multiplayer running game where a pangolin companion grows from your real runs, with Capture the Flag on real streets, live duels, and weekly leagues. Join the waitlist at [pangorun.com](https://pangorun.com)
+**[PangoRun](https://github.com/rojenwai/PangoRun-Showcase)** - a running game where a pangolin companion grows as you run in the real world. Join the waitlist at [pangorun.com](https://pangorun.com)
 
 <img src="https://img.shields.io/badge/Android_%7C_iOS-Launching_Soon-8F7BFE?style=for-the-badge&labelColor=0F2027" alt="Android and iOS - Launching Soon" />
 <img src="https://img.shields.io/badge/Innotech_2026-3rd_Place-CD7F32?style=for-the-badge&labelColor=0F2027" alt="Innotech 2026 - 3rd Place" />
