@@ -20,6 +20,14 @@ Computer Science & Engineering student at NIT Manipur, building where software m
 
 <img src="https://img.shields.io/badge/UBA_EduThon_2025-First_Runner_Up-8892B0?style=for-the-badge&labelColor=0F2027" alt="UBA EduThon 2025 - First Runner-Up" />
 
+**[LouAI](https://github.com/rojenwai/LouAI-Showcase)** - field intelligence platform for Manipur that reads satellite, soil, and weather data to advise farmers on what to plant in each part of a field, while giving agriculture officers a privacy-safe view of the state
+
+<img src="https://img.shields.io/badge/AI4SEVA_2026-3rd_Place-CD7F32?style=for-the-badge&labelColor=0F2027" alt="AI4SEVA 2026 - 3rd Place" />
+
+**[PangoRun](https://github.com/rojenwai/PangoRun-Showcase)** - multiplayer running game where a pangolin companion grows from your real runs, with Capture the Flag on real streets, live duels, and weekly leagues
+
+<img src="https://img.shields.io/badge/Innotech_2026-3rd_Place-CD7F32?style=for-the-badge&labelColor=0F2027" alt="Innotech 2026 - 3rd Place" />
+
 ## Featured Repos
 
 <div align="center">
