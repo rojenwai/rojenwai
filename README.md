@@ -33,8 +33,8 @@ Computer Science & Engineering student at NIT Manipur, building where software m
 
 <p align="center">
 <a href="https://github.com/rojenwai/CompanyOS"><img src="images/companyos.svg" width="49%" alt="CompanyOS: the open-source operating system for AI-native companies" /></a>
-<a href="https://github.com/rojenwai/SimuLab"><img src="images/simulab.svg" width="49%" alt="SimuLab: one engine for cellular automata, flocking agents, graph search and CPU schedulers" /></a>
-<a href="https://github.com/rojenwai/Astralis"><img src="images/astralis.svg" width="49%" alt="Astralis: real astronomical events turned into light, motion and generative music" /></a>
+<a href="https://github.com/rojenwai/simulab-sandbox"><img src="images/simulab.svg" width="49%" alt="SimuLab: one engine for cellular automata, flocking agents, graph search and CPU schedulers" /></a>
+<a href="https://github.com/rojenwai/astralis-universe"><img src="images/astralis.svg" width="49%" alt="Astralis: real astronomical events turned into light, motion and generative music" /></a>
 <a href="https://github.com/rojenwai/Yuki-Quadruped-Robot"><img src="images/yuki.svg" width="49%" alt="Yuki: a small quadruped robot companion that understands plain language, built on the open-source Sesame Robot project" /></a>
 </p>
 
