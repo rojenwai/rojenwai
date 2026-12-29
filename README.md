@@ -31,19 +31,21 @@ Computer Science & Engineering student at NIT Manipur, building where software m
 
 ## Featured Repos
 
-<div align="center">
+**[CompanyOS](https://github.com/rojenwai/CompanyOS)** - open-source operating system for running an AI-native company, with department handbooks and a runtime that orchestrates AI agents
 
-<a href="https://github.com/rojenwai/SimuLab"><img src="https://github-readme-stats.vercel.app/api/pin/?username=rojenwai&repo=SimuLab&hide_border=true&bg_color=0D1117&title_color=F5A623&icon_color=F5A623&text_color=C9D1D9" alt="SimuLab" /></a>
+<img src="https://img.shields.io/badge/AI_Agents-Python-F5A623?style=for-the-badge&labelColor=0F2027" alt="AI Agents - Python" />
 
-<a href="https://github.com/rojenwai/Astralis"><img src="https://github-readme-stats.vercel.app/api/pin/?username=rojenwai&repo=Astralis&hide_border=true&bg_color=0D1117&title_color=F5A623&icon_color=F5A623&text_color=C9D1D9" alt="Astralis" /></a>
+**[SimuLab](https://github.com/rojenwai/SimuLab)** - rule-based simulation sandbox where cellular automata, flocking agents, graph search, and CPU schedulers all run on one engine
 
-<a href="https://github.com/rojenwai/Falcon-GCS"><img src="https://github-readme-stats.vercel.app/api/pin/?username=rojenwai&repo=Falcon-GCS&hide_border=true&bg_color=0D1117&title_color=F5A623&icon_color=F5A623&text_color=C9D1D9" alt="Falcon-GCS" /></a>
+<img src="https://img.shields.io/badge/Simulation-TypeScript-F5A623?style=for-the-badge&labelColor=0F2027" alt="Simulation - TypeScript" />
 
-<a href="https://github.com/rojenwai/Yuki-Quadruped-Robot"><img src="https://github-readme-stats.vercel.app/api/pin/?username=rojenwai&repo=Yuki-Quadruped-Robot&hide_border=true&bg_color=0D1117&title_color=F5A623&icon_color=F5A623&text_color=C9D1D9" alt="Yuki-Quadruped-Robot" /></a>
+**[Astralis](https://github.com/rojenwai/Astralis)** - living digital artwork that turns real astronomical events into light, motion, and generative music
 
-<a href="https://github.com/rojenwai/CompanyOS"><img src="https://github-readme-stats.vercel.app/api/pin/?username=rojenwai&repo=CompanyOS&hide_border=true&bg_color=0D1117&title_color=F5A623&icon_color=F5A623&text_color=C9D1D9" alt="CompanyOS" /></a>
+<img src="https://img.shields.io/badge/Generative_Art-TypeScript-F5A623?style=for-the-badge&labelColor=0F2027" alt="Generative Art - TypeScript" />
 
-</div>
+**[Yuki-Quadruped-Robot](https://github.com/rojenwai/Yuki-Quadruped-Robot)** - small companion robot that responds to plain language by walking, dancing, and waving, built on the open-source Sesame Robot project
+
+<img src="https://img.shields.io/badge/Robotics-ESP32-F5A623?style=for-the-badge&labelColor=0F2027" alt="Robotics - ESP32" />
 
 ## Contact
 
